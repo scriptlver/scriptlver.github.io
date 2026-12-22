@@ -146,16 +146,18 @@ const en = {
   "cert-h3": "Certifications",
 
   "acc-0":
+    "Google Gemini Student Ambassador - Google Student Ambassador Program 2026",
+  "acc-1":
     "Galactic Problem Solver - NASA International Space Apps Challenge 2024",
-  "acc-1": "Build Infrastructure with Terraform on Google Cloud Skill Badge",
-  "acc-2": "Develop Your Google Cloud Network Skill Badge",
-  "acc-3": "BootCamp Microsoft AI for Tech - GitHub Copilot",
-  "acc-4": "Scrum Fundamentals Certified",
-  "acc-5": "Entrepreneurship Program - Ignite 2025",
-  "acc-6": "AI Builder with Lovable",
-  "acc-7": "Information Technology Security",
-  "acc-8": "Fundamentals of Intelligent Sensing Platforms for Industry",
-  "acc-9": "Career Essentials in Cybersecurity by Microsoft and LinkedIn",
+  "acc-2": "Build Infrastructure with Terraform on Google Cloud Skill Badge",
+  "acc-3": "Develop Your Google Cloud Network Skill Badge",
+  "acc-4": "BootCamp Microsoft AI for Tech - GitHub Copilot",
+  "acc-5": "Scrum Fundamentals Certified",
+  "acc-6": "Entrepreneurship Program - Ignite 2025",
+  "acc-7": "AI Builder with Lovable",
+  "acc-8": "Information Technology Security",
+  "acc-9": "Fundamentals of Intelligent Sensing Platforms for Industry",
+  "acc-10": "Career Essentials in Cybersecurity by Microsoft and LinkedIn",
 
   "contact-h2": "Contact",
   "contact-p":
@@ -268,17 +270,19 @@ const pt = {
   "cert-h3": "Certificações",
 
   "acc-0":
-    "Galactic Problem Solver - Nasa International Space Apps Challenge 2024",
-  "acc-1": "Build Infrastructure with Terraform on Google Cloud Skill Badge",
-  "acc-2": "Develop Your Google Cloud Network Skill Badge",
-  "acc-3": "BootCamp Microsoft AI for Tech - GitHub Copilot",
-  "acc-4": "Scrum Fundamentals Certified",
-  "acc-5": "Programa de Empreendedorismo - Ignite 2025",
-  "acc-6": "AI Builder com Lovable",
-  "acc-7": "Segurança em Tecnologia da Informação",
-  "acc-8":
+    "Embaixadora Estudantil do Google Gemini - Programa de Embaixadores Estudantis 2026",
+  "acc-1":
+    "Galactic Problem Solver - NASA International Space Apps Challenge 2024",
+  "acc-2": "Build Infrastructure with Terraform on Google Cloud Skill Badge",
+  "acc-3": "Develop Your Google Cloud Network Skill Badge",
+  "acc-4": "BootCamp Microsoft AI for Tech - GitHub Copilot",
+  "acc-5": "Scrum Fundamentals Certified",
+  "acc-6": "Programa de Empreendedorismo - Ignite 2025",
+  "acc-7": "AI Builder com Lovable",
+  "acc-8": "Segurança em Tecnologia da Informação",
+  "acc-9":
     "Fundamentos das Plataformas de Sensoriamento Inteligente para Indústria",
-  "acc-9": "Career Essentials in Cybersecurity by Microsoft and Linkedln",
+  "acc-10": "Career Essentials in Cybersecurity by Microsoft and Linkedln",
 
   "contact-h2": "Contato",
   "contact-p":
