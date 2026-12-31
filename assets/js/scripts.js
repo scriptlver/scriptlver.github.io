@@ -163,7 +163,7 @@ const en = {
   "contact-p":
     "I'm available for services and new connections. Contact me via email and connect with me through my social networks.",
 
-  footer: "© 2026 Lavinia Ribeiro. All rights reserved.",
+  footer: "© 2027 Lavinia Ribeiro. All rights reserved.",
 };
 
 const pt = {
@@ -288,7 +288,7 @@ const pt = {
   "contact-p":
     "Estou disponível para serviços e novas conexões. Contate-me via e-mail e conecte-se comigo através das minhas redes sociais.",
 
-  footer: "© 2026 Lavinia Ribeiro. Todos os direitos reservados.",
+  footer: "© 2027 Lavinia Ribeiro. Todos os direitos reservados.",
 };
 
 function q(selector) {
